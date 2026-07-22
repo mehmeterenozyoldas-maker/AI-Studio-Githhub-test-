@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@keyframes petBreathing {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.015);
+  }
+}
+
+.animate-pet-breathing {
+  animation: petBreathing 4s ease-in-out infinite;
+}

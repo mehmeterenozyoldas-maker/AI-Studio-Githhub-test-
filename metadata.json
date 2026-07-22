@@ -1,0 +1,6 @@
+{
+  "name": "Antonio's Paper Pets: AI Edition",
+  "description": "An intelligent, multi-platform spatial desk companion powered by Gemini AI, bridging physical papercraft with interactive OLED AI pets for focus, vision analysis, and tech upcycling.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
